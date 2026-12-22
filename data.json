@@ -59,20 +59,6 @@
    "featured": true,
    "sold": false,
    "icon": "🚗"
-  },
-  {
-   "id": 1797944603862,
-   "name": "ข้าวสาลี",
-   "cat": "รถยนต์มือสอง",
-   "price": 2999999,
-   "desc": "ตัวเดินสายงานที่ต้องใช้เอกสารเป็นที่ปรึกษาได้ตลอด(ข้อเสีย เตี้ย)",
-   "specs": {},
-   "images": [
-    "images/1797945550695-svr5o.jpg"
-   ],
-   "featured": true,
-   "sold": false,
-   "icon": "🚗"
   }
  ],
  "reviews": []
