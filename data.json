@@ -45,20 +45,6 @@
    "featured": true,
    "sold": false,
    "icon": "🚗"
-  },
-  {
-   "id": 1797942684606,
-   "name": "คุณพี่สุดสวย",
-   "cat": "รถยนต์มือสอง",
-   "price": 999999999,
-   "desc": "ถ้าซื้อไปสามารถคุ้มได้ทุกคนทุกอย่าง ขอแค่อย่าเถียงกลับพอ",
-   "specs": {},
-   "images": [
-    "images/1797942681647-1gumi.jpg"
-   ],
-   "featured": true,
-   "sold": false,
-   "icon": "🚗"
   }
  ],
  "reviews": []
