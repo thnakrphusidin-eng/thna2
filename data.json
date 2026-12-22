@@ -17,6 +17,20 @@
    "featured": false,
    "sold": false,
    "icon": "👕"
+  },
+  {
+   "id": 1797941795510,
+   "name": "ทดสอบรถ",
+   "cat": "รถยนต์มือสอง",
+   "price": 700000,
+   "desc": "ของดีแต่อยู่ช่วงทดสอบ",
+   "specs": {},
+   "images": [
+    "images/1797941792255-fmknm.jpg"
+   ],
+   "featured": true,
+   "sold": false,
+   "icon": "🚗"
   }
  ],
  "reviews": []
