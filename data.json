@@ -45,20 +45,6 @@
    "featured": true,
    "sold": false,
    "icon": "🚗"
-  },
-  {
-   "id": 1797944524181,
-   "name": "MAX",
-   "cat": "รถยนต์มือสอง",
-   "price": 1000000,
-   "desc": "เป็นหัวหน้าทีมต่างๆได้ดี(ข้อเสียเป็นintrovert)",
-   "specs": {},
-   "images": [
-    "images/1797944521568-r5wgr.jpg"
-   ],
-   "featured": true,
-   "sold": false,
-   "icon": "🚗"
   }
  ],
  "reviews": []
