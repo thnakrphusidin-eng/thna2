@@ -87,6 +87,20 @@
    "featured": true,
    "sold": false,
    "icon": "🚗"
+  },
+  {
+   "id": 1797944769228,
+   "name": "แทนที่ไม่ใช่ตัวแทน",
+   "cat": "รถยนต์มือสอง",
+   "price": 999999999,
+   "desc": "ตัวตึงสายฮ่าไปที่ไหนชิปหายที่นั้น(ถ้าไปกับเพื่อน)",
+   "specs": {},
+   "images": [
+    "images/1797944766590-xnwkp.jpg"
+   ],
+   "featured": true,
+   "sold": false,
+   "icon": "🚗"
   }
  ],
  "reviews": []
