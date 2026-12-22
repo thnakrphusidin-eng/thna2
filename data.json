@@ -1,0 +1,23 @@
+{
+ "config": {
+  "name": "",
+  "tagline": ""
+ },
+ "products": [
+  {
+   "id": 1797941594764,
+   "name": "เสื้อดี",
+   "cat": "เสื้อผ้า",
+   "price": 300000,
+   "desc": "ของดีซีเคร็ด",
+   "specs": {},
+   "images": [
+    "images/1797941592972-4mrs2.jpg"
+   ],
+   "featured": false,
+   "sold": false,
+   "icon": "👕"
+  }
+ ],
+ "reviews": []
+}
