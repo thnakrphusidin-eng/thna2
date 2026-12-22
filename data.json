@@ -3,21 +3,6 @@
   "name": "",
   "tagline": ""
  },
- "products": [
-  {
-   "id": 1797942543937,
-   "name": "คุณแม่แดง",
-   "cat": "รถยนต์มือสอง",
-   "price": 50000000,
-   "desc": "คุ้มทุกอย่างทำได้ทุกที่",
-   "specs": {},
-   "images": [
-    "images/1797942541270-v20hf.jpg"
-   ],
-   "featured": true,
-   "sold": false,
-   "icon": "🚗"
-  }
- ],
+ "products": [],
  "reviews": []
 }
