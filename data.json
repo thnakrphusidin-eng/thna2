@@ -3,21 +3,6 @@
   "name": "",
   "tagline": ""
  },
- "products": [
-  {
-   "id": 1797944195374,
-   "name": "น้องแอม",
-   "cat": "รถยนต์มือสอง",
-   "price": 50,
-   "desc": "ตัวตึงแนะนำดีถึงจะซึนเดเรนิดหน่อยแต่บอกไรทำหมด",
-   "specs": {},
-   "images": [
-    "images/1797944192841-vw8uq.jpg"
-   ],
-   "featured": true,
-   "sold": false,
-   "icon": "🚗"
-  }
- ],
+ "products": [],
  "reviews": []
 }
